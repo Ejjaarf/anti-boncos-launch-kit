@@ -54,9 +54,6 @@ section.hero{padding:30px 0 64px}
 .top{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:var(--muted);margin-bottom:40px}
 .top b{color:var(--fg);font-size:17px}
 .facts{margin-top:16px;font-size:14.5px;color:var(--muted)}
-
-/* highlight */
-.highlight {background: linear-gradient(transparent 35%,#ffeb3b 35%,#ffeb3b 90%,transparent 90%);color: #171717;padding: 2px 4px;font-weight: 800;}
   
 /* tombol */
 .btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--btn);color:#fff;text-decoration:none;font-weight:700;font-size:18px;letter-spacing:-.005em;padding:17px 30px;border-radius:8px;transition:background .15s,transform .15s}
@@ -181,6 +178,10 @@ footer{background:#050813;color:#8e98ba;padding:22px 0 40px;font-size:13.5px}
 .peek{gap:26px}.peek .shot a{display:block}.peek figcaption{margin-top:10px;font-size:14.5px;line-height:1.55;color:var(--muted)}.peek figcaption b{color:var(--fg)}
 .outs{list-style:none;margin:0 0 16px}.outs li{position:relative;padding:8px 0 8px 30px}.outs li:before{content:"";position:absolute;left:2px;top:15px;width:12px;height:7px;border-left:2px solid var(--num);border-bottom:2px solid var(--num);transform:rotate(-45deg)}
 .ul{text-decoration:underline;text-decoration-color:#4d7cff;text-decoration-thickness:4px;text-underline-offset:7px;text-decoration-skip-ink:none}
+.mark{background:linear-gradient(104deg,rgba(250,204,21,0) .9%,rgba(250,204,21,.8) 2.4%,rgba(250,204,21,.6) 6%,rgba(250,204,21,.7) 96%,rgba(250,204,21,0) 98%);padding:.04em .28em;margin:0 -.14em;border-radius:.3em .8em .3em .8em;-webkit-box-decoration-break:clone;box-decoration-break:clone;}
+
+/* di section gelap, teks di atas kuning harus gelap supaya kebaca */
+.s-deep .mark,.s-navy .mark{color:#0b1022}
 .stat b{color:#fff}
 .hero-gif{max-width:480px;margin:6px 0 26px}
 .me{background:rgba(243,238,228,.10);border-radius:14px;padding:24px 20px;margin-top:6px}
@@ -195,7 +196,7 @@ footer{background:#050813;color:#8e98ba;padding:22px 0 40px;font-size:13.5px}
     <div class="top"><b>@ejjaarf</b><span>Meta Ads Specialist</span></div>
     <h1>Punya produk digital, tapi <span class="ul">masih takut ngiklan di Meta Ads?</span></h1>
     <figure class="hero-gif"><img src="Leo.gif" width="480" height="270" alt="Leonardo DiCaprio"></figure>
-    <p class="lead"><span clas="highlight"><strong>Contek Framework Anti Boncos Launch!</strong></span> gak perlu jago ngiklan, langsung paham cara ngiklan yang anti boncos bahkan sebelum iklan lu jalan.</p>
+    <p class="lead"><span clas="mark"><strong>Contek Framework Anti Boncos Launch!</strong></span> gak perlu jago ngiklan, langsung paham cara ngiklan yang anti boncos bahkan sebelum iklan lu jalan.</p>
     <a class="btn" href="#beli" data-cta="hero" data-go="pricing" data-to="beli">Gue Mau Frameworknya<svg class="ar" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     <p class="facts">Framework Anti Boncos Launch &middot; siap pakai &middot; langsung contek</p>
   </div>
